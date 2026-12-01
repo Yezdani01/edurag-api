@@ -1,0 +1,17 @@
+.env
+.env.*
+!.env.example
+.venv/
+venv/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+*.py[cod]
+*.db
+*.db-*
+*.sqlite*
+*.joblib
+*.npy
+*.log
+.DS_Store
+.coverage
