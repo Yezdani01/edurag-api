@@ -83,6 +83,8 @@ The sample passages live in [data/chunks.json](data/chunks.json) and load on sta
 
 ## Enable live Groq answers
 
+You can create an API_KEY for free [here](https://console.groq.com/keys).
+
 Stop the demo with `Ctrl+C`. In the local `.env`, set `EDURAG_MODE=groq`, add your key to `GROQ_API_KEY`, and set `DATABASE_URL=sqlite:///./edurag.db` to keep live history in a separate SQLite file. The defaults are `https://api.groq.com/openai/v1` and `openai/gpt-oss-120b`. Start Uvicorn again from the activated terminal.
 
 ```bash
